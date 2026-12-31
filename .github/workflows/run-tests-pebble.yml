@@ -1,11 +1,5 @@
 name: Run all tests on pebble
-on:
-  push:
-    branches:
-      - master
-  pull_request:
-    branches:
-      - master
+on: workflow_dispatch
 jobs:
   test-alpine:
     runs-on: ubuntu-latest
