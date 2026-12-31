@@ -1,7 +1,4 @@
-on:
-  schedule:
-    - cron: "0 0 * * *"
-
+on: workflow_dispatch
 name: Run Stale Bot on Issue Comments
 
 jobs:
